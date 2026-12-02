@@ -14,7 +14,9 @@ public class SmoothCamMod implements ClientModInitializer {
     public void onInitializeClient() {
         ModConfig.load();
 
-        KeyMapping.Category category = KeyMapping.Category.register(Identifier.fromNamespaceAndPath("smoothcam", "main"));
+        KeyMapping.Category category = KeyMapping.Category.register(
+                Identifier.fromNamespaceAndPath("smoothcam", "main")
+        );
 
         openMenuKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 "key.smoothcam.open_menu",
