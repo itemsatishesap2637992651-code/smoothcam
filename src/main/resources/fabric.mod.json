@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothcam",
+  "version": "${version}",
+  "name": "SmoothCam Anti-Jitter",
+  "description": "Yuksek hassasiyette ekran titremesini onleyen ozel hassasiyet modu.",
+  "authors": ["Paralel"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.paralel.smoothcam.SmoothCamMod"
+    ]
+  },
+  "mixins": [
+    "smoothcam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
